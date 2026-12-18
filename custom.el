@@ -8,10 +8,12 @@
    '("c4df9006b9eb32599d758800a32f3487c2cdf13826084511783b47d419024af2"
      default))
  '(package-selected-packages
-   '(0blayout catppuccin-theme claude-code claude-code-context eca magit
-              magit-section markdown-mode markdown-preview-mode
-              mixed-pitch nyan-mode olivetti recall
-              treemacs-icons-dired)))
+   '(0blayout catppuccin-theme claude-code claude-code-context consult
+              corfu doom-themes eca ef-themes flycheck gleam-ts-mode
+              lsp-ui magit magit-section marginalia markdown-mode
+              markdown-preview-mode mixed-pitch nyan-mode olivetti
+              orderless recall rustic treemacs-icons-dired vertico
+              yasnippet)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
